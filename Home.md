@@ -18,7 +18,8 @@ function callback(result, components) {
 
 
 //Then call the getFingerPrint function.  We can optionally pass in an object with some options disabled. 
-var options = {excludeUserAgent: false } 
+var options = {excludeUserAgent: false, excludeCanvas: false } 
+// if option is set to false - it will exclude that from the hash calculation.
 plugins.svyfingerprintFingerprint.getFingerPrint(callback,options);
 
 });
