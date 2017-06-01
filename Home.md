@@ -29,6 +29,14 @@ plugins.svyfingerprintFingerprint.getFingerPrint(callback,options);
 ### getFingerPrint
 call the service and returns a callback function with two parameters (results and components)
 
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+Function| callback | a callback function to return results | Required
+Object| options | an object with options to disable or enable | Optional
+
+
 ### List of fingerprinting options
 1. swfContainerId - specifies the dom element ID to be used for swf embedding
 2. swfPath - specifies the path to the FontList.swf
